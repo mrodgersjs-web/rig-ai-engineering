@@ -1,0 +1,1 @@
+- 2026-11-29 19:59 merged @{u} be901de, kept on-push rig-lattice (conductor sync-back, APPROVE syncback-1129c-rig-ai-engineering)
